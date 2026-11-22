@@ -25,6 +25,7 @@ export interface Review {
   subject: string;
   rating: number;
   text: string;
+  platform?: string;
 }
 
 export interface BlogPost {
