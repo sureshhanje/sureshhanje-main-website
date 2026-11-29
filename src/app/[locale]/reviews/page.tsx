@@ -426,14 +426,12 @@ export default function ReviewsPage() {
               <div className="flex items-center justify-center gap-2 mb-3">
                 <Sparkles className="w-5 h-5 text-amber-500 animate-pulse" />
                 <span className="text-xs font-bold uppercase tracking-wider text-primary-700 dark:text-primary-300">
-                  {locale === 'kn' ? 'ಅಂತ್ಯವಿಲ್ಲದ ವಿಮರ್ಶೆಗಳು ಮತ್ತು ಮೆಚ್ಚುಗೆಗಳು' : 'Endless Reviews & Appreciation'}
+                  Endless Reviews & Appreciation
                 </span>
                 <Heart className="w-4 h-4 text-rose-500 fill-rose-500" />
               </div>
               <p className="text-gray-700 dark:text-gray-200 text-sm sm:text-base font-medium leading-relaxed">
-                {locale === 'kn'
-                  ? 'ಕಳೆದ ಹಲವು ವರ್ಷಗಳಿಂದ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಪೋಷಕರಿಂದ ನೂರಾರು ಅದ್ಭುತ ವಿಮರ್ಶೆಗಳು ನಿರಂತರವಾಗಿ ಬರುತ್ತಿವೆ. ಈ ಅಪಾರ ಪ್ರೀತಿ ಮತ್ತು ಮೆಚ್ಚುಗೆಯನ್ನು ಒಂದೇ ಪುಟದಲ್ಲಿ ಪೂರ್ಣವಾಗಿ ಪ್ರದರ್ಶಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಮ್ಮ ಮೇಲೆ ಇಟ್ಟಿರುವ ನಂಬಿಕೆಗೆ ಹೃತ್ಪೂರ್ವಕ ಧನ್ಯವಾದಗಳು!'
-                  : 'We receive endless heartfelt reviews and wonderful feedback from students and parents year after year. With hundreds of success stories and notes of appreciation, we couldn’t fit them all on a single page. We are deeply grateful for your continuous trust and love!'}
+                We receive endless heartfelt reviews and wonderful feedback from students and parents year after year. With hundreds of success stories and notes of appreciation, we couldn’t fit them all on a single page. We are deeply grateful for your continuous trust and love!
               </p>
             </div>
           </div>

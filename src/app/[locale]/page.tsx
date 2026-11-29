@@ -93,8 +93,8 @@ export default function HomePage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 text-left">
-                    <div className="text-lg font-bold text-white">ಸುರೇಶ ಹಂಜೆ</div>
-                    <div className="text-sm text-white/70">ಕನ್ನಡ ಶಿಕ್ಷಕ • 15+ Years</div>
+                    <div className="text-lg font-bold text-white">Suresh Hanje</div>
+                    <div className="text-sm text-white/70">Kannada Teacher • 15+ Years</div>
                   </div>
                 </div>
               </FadeIn>

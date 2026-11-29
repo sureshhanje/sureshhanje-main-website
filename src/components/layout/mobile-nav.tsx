@@ -94,7 +94,6 @@ export function MobileNav({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
 
               <div className="p-4 border-t border-gray-100 dark:border-[#1e1835] space-y-3">
                 <div className="flex items-center gap-2">
-                  <LanguageSwitcher />
                   <ThemeToggle />
                 </div>
                 <Link

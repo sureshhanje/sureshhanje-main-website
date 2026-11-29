@@ -52,10 +52,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     creator: 'Suresh Hanje',
     publisher: 'Suresh Hanje Kannada Academy',
     alternates: {
-      canonical: canonicalUrl,
+      canonical: siteConfig.url,
       languages: {
         en: siteConfig.url,
-        kn: `${siteConfig.url}/kn`,
       },
     },
     openGraph: {
@@ -121,7 +120,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning data-scroll-behavior="smooth" className={inter.variable}>
+    <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth" className={inter.variable}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

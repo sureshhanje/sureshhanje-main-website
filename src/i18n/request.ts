@@ -4,13 +4,13 @@ import { routing } from './routing';
 export default getRequestConfig(async ({ requestLocale }) => {
   let locale = await requestLocale;
 
-  if (!locale || !routing.locales.includes(locale as 'en' | 'kn')) {
+  if (!locale || !routing.locales.includes(locale as any)) {
     locale = routing.defaultLocale;
   }
 
   return {
-    locale,
+    locale: 'en',
     timeZone: 'Asia/Kolkata',
-    messages: (await import(`../../messages/${locale}.json`)).default,
+    messages: (await import('../../messages/en.json')).default,
   };
 });
